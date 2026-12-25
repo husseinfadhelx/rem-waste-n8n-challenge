@@ -102,17 +102,17 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1-HI1DydzqmIJVL6kUxY2hJI_WqaFjYLqatjpqGYGcBE",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Lead Scoring Sheet",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1-HI1DydzqmIJVL6kUxY2hJI_WqaFjYLqatjpqGYGcBE/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "الورقة1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1-HI1DydzqmIJVL6kUxY2hJI_WqaFjYLqatjpqGYGcBE/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -550,7 +550,7 @@
         "subject": "Welcome to REM Waste – Let’s Get Started!",
         "message": "=<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Welcome to REM Waste</title>\n</head>\n<body style=\"margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f4; color: #333;\">\n  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n    <tr>\n      <td align=\"center\" style=\"padding: 40px 10px;\">\n        <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" width=\"600\" style=\"background-color: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 0 20px rgba(0,0,0,0.1);\">\n          <tr>\n            <td style=\"background-color: #2e7d32; padding: 20px 30px;\">\n              <h1 style=\"margin: 0; color: #ffffff; font-size: 24px;\">🌍 Welcome to REM Waste, {{ $json.full_name }} !</h1>\n            </td>\n          </tr>\n          <tr>\n            <td style=\"padding: 30px;\">\n              <p style=\"font-size: 16px; line-height: 1.6;\">\n                Thank you for reaching out and expressing interest in <strong>REM Waste</strong>. We're excited to connect with forward-thinking businesses like yours that are focused on sustainability and cost-effective waste solutions.\n              </p>\n\n              <p style=\"font-size: 16px; line-height: 1.6;\">\n                Here’s what you can expect next:\n              </p>\n\n              <ul style=\"font-size: 16px; padding-left: 20px; line-height: 1.8;\">\n                <li>✅ One of our specialists will review your inquiry.</li>\n                <li>✅ You’ll receive personalized recommendations soon.</li>\n                <li>✅ Explore our <a href=\"https://www.remwaste.com/case-studies\" target=\"_blank\" style=\"color: #2e7d32; text-decoration: underline;\">case studies</a> to see how we’ve helped businesses like yours.</li>\n              </ul>\n\n              <p style=\"font-size: 16px; line-height: 1.6;\">\n                We're committed to helping you reduce waste, improve efficiency, and make a lasting environmental impact.\n              </p>\n\n              <p style=\"font-size: 16px; font-style: italic; color: #555;\">Let’s build a cleaner future together.</p>\n\n              <hr style=\"margin: 30px 0; border: none; border-top: 1px solid #ddd;\" />\n\n              <p style=\"font-size: 15px;\">\n                Warm regards,<br>\n                <strong>The REM Waste Team 🌱</strong><br>\n                <a href=\"https://www.remwaste.com\" style=\"color: #2e7d32;\">www.remwaste.com</a>\n              </p>\n            </td>\n          </tr>\n          <tr>\n            <td style=\"background-color: #f0f0f0; padding: 15px; text-align: center; font-size: 12px; color: #888;\">\n              © 2025 REM Waste. All rights reserved.\n            </td>\n          </tr>\n        </table>\n      </td>\n    </tr>\n  </table>\n</body>\n</html>\n",
         "options": {
-          "replyTo": "hussein.alali80163@gmail.com"
+          "replyTo": "reply@example.com"
         }
       },
       "type": "n8n-nodes-base.gmail",
@@ -571,7 +571,7 @@
     },
     {
       "parameters": {
-        "jsonSchemaExample": "{\n  \"subject\": \"Sustainable Waste Management Solutions for Hussein Fadhel's\",\n  \"recipient_name\": \"Hussein\",\n  \"body_paragraphs\": [\n    \"Hussein, reduce your company's environmental footprint and significantly lower waste management costs – simultaneously – with REM Waste's innovative solutions.\",\n    \"Our tailored strategies deliver measurable ROI through optimized waste streams and reduced disposal fees, freeing up valuable resources for your core business.\",\n    \"We recently helped a similar sized company (50 employees) like yours save 15% on their annual waste budget and divert over 60% of their waste from landfills through our comprehensive recycling and composting programs.\",\n    \"For a company of your size (50 employees) and with a budget of £9000, we can create a bespoke plan focusing on areas likely yielding the highest returns, such as improving recycling rates or introducing more efficient waste segregation methods.\",\n    \"This results in both financial savings and a demonstrably reduced carbon footprint, enhancing your company's sustainability profile.\"\n  ],\n  \"cta\": \"https://www.remwaste.com\",\n  \"phone\": \"07830117210\"\n}\n"
+        "jsonSchemaExample": "{\n  \"subject\": \"Sustainable Waste Management Solutions for Hussein Fadhel's\",\n  \"recipient_name\": \"Hussein\",\n  \"body_paragraphs\": [\n    \"Hussein, reduce your company's environmental footprint and significantly lower waste management costs – simultaneously – with REM Waste's innovative solutions.\",\n    \"Our tailored strategies deliver measurable ROI through optimized waste streams and reduced disposal fees, freeing up valuable resources for your core business.\",\n    \"We recently helped a similar sized company (50 employees) like yours save 15% on their annual waste budget and divert over 60% of their waste from landfills through our comprehensive recycling and composting programs.\",\n    \"For a company of your size (50 employees) and with a budget of £9000, we can create a bespoke plan focusing on areas likely yielding the highest returns, such as improving recycling rates or introducing more efficient waste segregation methods.\",\n    \"This results in both financial savings and a demonstrably reduced carbon footprint, enhancing your company's sustainability profile.\"\n  ],\n  \"cta\": \"https://www.remwaste.com\",\n  \"phone\": \"+440000000000\"\n}\n"
       },
       "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
       "typeVersion": 1.3,
@@ -584,7 +584,7 @@
     },
     {
       "parameters": {
-        "jsonSchemaExample": "{\n  \"full_name\": \"Hussein Alali\",\n  \"email\": \"hussein@example.com\",\n  \"phone\": \"07830117210\",\n  \"company_size\": \"50-100\",\n  \"budget\": 3000,\n  \"interest_level\": \"Medium\",\n  \"score\": \"Warm\",\n  \"recommendation_summary\": {\n    \"headline\": \"Promising lead with moderate interest and healthy budget\",\n    \"why_important\": \"This lead has a reasonable budget (£3000) and expressed medium interest, making it a candidate worth nurturing.\",\n    \"potential_value\": \"With the right guidance, we could help them optimize their waste strategy and deliver measurable ROI through sustainability.\",\n    \"suggested_actions\": [\n      \"Send a personalized case study relevant to similar businesses\",\n      \"Follow up with a mid-tier consultation offer\",\n      \"Monitor engagement and escalate if interest increases\"\n    ],\n    \"tone_guidance\": \"Maintain a warm, educational tone — offer value, not pressure.\"\n  }\n}\n"
+        "jsonSchemaExample": "{\n  \"full_name\": \"Hussein Alali\",\n  \"email\": \"hussein@example.com\",\n  \"phone\": \"+440000000000\",\n  \"company_size\": \"50-100\",\n  \"budget\": 3000,\n  \"interest_level\": \"Medium\",\n  \"score\": \"Warm\",\n  \"recommendation_summary\": {\n    \"headline\": \"Promising lead with moderate interest and healthy budget\",\n    \"why_important\": \"This lead has a reasonable budget (£3000) and expressed medium interest, making it a candidate worth nurturing.\",\n    \"potential_value\": \"With the right guidance, we could help them optimize their waste strategy and deliver measurable ROI through sustainability.\",\n    \"suggested_actions\": [\n      \"Send a personalized case study relevant to similar businesses\",\n      \"Follow up with a mid-tier consultation offer\",\n      \"Monitor engagement and escalate if interest increases\"\n    ],\n    \"tone_guidance\": \"Maintain a warm, educational tone — offer value, not pressure.\"\n  }\n}\n"
       },
       "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
       "typeVersion": 1.3,
@@ -710,7 +710,7 @@
         "subject": "={{ $json.output.subject }}",
         "message": "=<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>REM Waste</title>\n  <style>\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: #f7f9fb;\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n      color: #333;\n    }\n    .container {\n      width: 100%;\n      padding: 40px 0;\n      display: flex;\n      justify-content: center;\n    }\n    .card {\n      background: #ffffff;\n      width: 600px;\n      border-radius: 10px;\n      box-shadow: 0 0 25px rgba(0, 0, 0, 0.05);\n      overflow: hidden;\n    }\n    .header {\n      background-color: #2e7d32;\n      padding: 20px 30px;\n      color: #ffffff;\n    }\n    .header h1 {\n      margin: 0;\n      font-size: 22px;\n    }\n    .body {\n      padding: 30px;\n      font-size: 16px;\n      line-height: 1.6;\n    }\n    .cta {\n      margin-top: 30px;\n      text-align: center;\n    }\n    .cta a {\n      background-color: #2e7d32;\n      color: white;\n      text-decoration: none;\n      padding: 12px 20px;\n      border-radius: 5px;\n      font-weight: bold;\n      display: inline-block;\n    }\n    .footer {\n      background-color: #f0f0f0;\n      padding: 15px;\n      text-align: center;\n      font-size: 12px;\n      color: #888;\n    }\n  </style>\n</head>\n<body>\n  <div class=\"container\">\n    <div class=\"card\">\n      <div class=\"header\">\n        <h1>Hi {{ $json.output.recipient_name }}, let's take your sustainability to the next level 🌍</h1>\n      </div>\n      <div class=\"body\">\n       {{ $json.output.body_paragraphs }}\n        <div class=\"cta\">\n          <a href=\"https://www.remwaste.com\" target=\"_blank\">\n            Schedule Your Free Strategy Call\n          </a>\n        </div>\n      </div>\n      <div class=\"footer\">\n        © 2025 REM Waste – All rights reserved.\n      </div>\n    </div>\n  </div>\n</body>\n</html>\n",
         "options": {
-          "replyTo": "hussein.alali80163@gmail.com"
+          "replyTo": "reply@example.com"
         }
       },
       "type": "n8n-nodes-base.gmail",

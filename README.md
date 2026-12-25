@@ -5,11 +5,7 @@
 
 With utmost appreciation for the opportunity to take part in REM Waste's technical challenge, I present this fully functional workflow built using **free-tier tools**. It automates the intake, qualification, and follow-up of marketing leads based on interest and budget — storing results in Google Sheets and notifying the team via Slack when a high-potential opportunity arises. This solution aligns with the specifications outlined in your brief and is designed with scalability, clarity, and operational efficiency in mind.
 
-> 🌐 **Webhook Endpoint**: [Submit via webhook](https://husseinfadhelahmed.app.n8n.cloud/webhook/lead-webhook) &#x20;
->
 > 🧾 **Form (Tally.so)**: [Lead Submission Form](https://tally.so/r/wdoMEo) &#x20;
->
-> 📊 **Google Sheet**: [View Submitted Leads](https://docs.google.com/spreadsheets/d/1-HI1DydzqmIJVL6kUxY2hJI_WqaFjYLqatjpqGYGcBE/edit?usp=sharing)
 
 > 📸 *Tally Form Preview:* ![Tally Form](./assets/tally_form_preview.png)
 
@@ -142,7 +138,7 @@ Such personalization ensures every high-potential lead receives a message that i
 
 For manual validation and testing:
 
-* **POST URL**: `https://husseinfadhelahmed.app.n8n.cloud/webhook/lead-webhook`
+* **POST URL**: `https://YOUR-N8N-HOST/webhook/lead-webhook`
 * **Headers**: `Content-Type: application/json`
 * **Body**:
 
@@ -160,8 +156,8 @@ For manual validation and testing:
     "createdAt": "2025-07-04T04:56:38.000Z",
     "fields": [
       { "label": "Full Name", "value": "Hussein Fadhel" },
-      { "label": "Phone Number", "value": "+9647830117210" },
-      { "label": "E-mail Address", "value": "hussein.alali80163@gmail.com" },
+      { "label": "Phone Number", "value": "+440000000000" },
+      { "label": "E-mail Address", "value": "lead@example.com" },
       { "label": "Company size", "value": "20" },
       {
         "label": "Interest Level",
@@ -204,3 +200,12 @@ This workflow was developed with sincere attention to the scope challenge and bu
 
 Thank you for your kind consideration.
 
+## Set it up yourself
+
+1. Import `Lead Scoring & Notification Bot.json` into n8n.
+2. Connect your own Google Sheets, Slack, Gmail and Gemini credentials.
+3. Choose your own sheet, Slack channels and reply-to address in the nodes.
+
+## Licence
+
+The workflow and this text are under the MIT licence, see [LICENSE](LICENSE). The REM Waste name belongs to its owner. Contact details in the screenshots are covered on purpose.
